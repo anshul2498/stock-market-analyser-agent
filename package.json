@@ -1,0 +1,17 @@
+{
+  "name": "stock-market-analyser-agent",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "start:server": "npm --workspace server start",
+    "start:client": "npm --workspace client dev",
+    "dev": "npm run start:server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+export default [
+  { symbol: 'RELIANCE', name: 'Reliance Industries' },
+  { symbol: 'TCS', name: 'TCS' },
+  { symbol: 'HDFCBANK', name: 'HDFC Bank' },
+  { symbol: 'INFY', name: 'Infosys' },
+  { symbol: 'HDFC', name: 'HDFC' },
+  { symbol: 'ICICIBANK', name: 'ICICI Bank' },
+  { symbol: 'KOTAKBANK', name: 'Kotak Mahindra Bank' },
+  { symbol: 'LT', name: 'Larsen & Toubro' },
+  { symbol: 'SBIN', name: 'State Bank of India' },
+  { symbol: 'AXISBANK', name: 'Axis Bank' },
+  { symbol: 'ITC', name: 'ITC' },
+  { symbol: 'BAJAJ-AUTO', name: 'Bajaj Auto' },
+  { symbol: 'HINDUNILVR', name: 'Hindustan Unilever' },
+  { symbol: 'BHARTIARTL', name: 'Bharti Airtel' },
+  { symbol: 'MARUTI', name: 'Maruti Suzuki' },
+  { symbol: 'SUNPHARMA', name: 'Sun Pharmaceutical' },
+  { symbol: 'ADANIPORTS', name: 'Adani Ports' },
+  { symbol: 'HCLTECH', name: 'HCL Technologies' },
+  { symbol: 'TECHM', name: 'Tech Mahindra' },
+  { symbol: 'WIPRO', name: 'Wipro' }
+];
